@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cmd /c \"dir \"\"D:\\\\javacode\\\\newbee-mall\"\" /b\")",
+      "PowerShell(cmd /c \"dir \"\"D:\\\\javacode\\\\newbee-mall\\\\newbee-mall\"\" /b\")",
+      "PowerShell(cmd /c \"dir \"\"D:\\\\javacode\\\\newbee-mall\\\\newbee-mall\\\\src\\\\main\\\\java\\\\com\"\" /s /b /ad\")",
+      "WebSearch"
+    ]
+  }
+}
